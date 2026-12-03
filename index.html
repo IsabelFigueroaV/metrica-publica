@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Métrica Pública · Chile</title>
+  <meta name="description" content="Una mirada integral a la estructura y evolución de los cargos y remuneraciones del Estado." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 28px; }
+    .stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); }
+    .stat b { display: block; font-size: 1.9rem; line-height: 1.1; color: var(--accent); }
+    .stat span { color: var(--muted); font-size: .95rem; }
+    .report { margin-top: 24px; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); box-shadow: var(--shadow); aspect-ratio: 16 / 9; }
+    .report iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .report__pending { height: 100%; display: grid; place-items: center; text-align: center; padding: 24px; color: var(--muted); }
+    .list { margin-top: 16px; display: grid; gap: 10px; }
+    .list li { padding-left: 18px; position: relative; }
+    .list li::before { content: ""; position: absolute; left: 0; top: .65em; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+    .note { margin-top: 18px; color: var(--muted); font-size: .95rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="#inicio" aria-label="Métrica Pública, inicio">
+        <span class="brand__mark" aria-hidden="true">M</span>Métrica Pública
+      </a>
+      <nav aria-label="Secciones">
+        <a href="#informe">Informe</a>
+        <a href="#fuente">Fuente</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#autoria">Autoría</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <div class="wrap">
+        <p class="eyebrow">Chile · datos de Transparencia Activa</p>
+        <h1>Métrica <span class="grad">Pública</span></h1>
+        <p class="lead">Una mirada integral a la estructura y evolución de los cargos y remuneraciones del Estado.</p>
+        <div class="cta">
+          <a class="btn btn--primary" href="#informe">Ver el informe</a>
+          <a class="btn btn--ghost" href="#fuente">De dónde salen los datos</a>
+        </div>
+        <ul class="stats" aria-label="Cifras del corte vigente">
+          <li class="stat"><b>43,2 millones</b><span>de registros de cargos publicados</span></li>
+          <li class="stat"><b>58 meses</b><span>enero de 2022 a octubre de 2026</span></li>
+          <li class="stat"><b>Más de 950</b><span>instituciones públicas</span></li>
+          <li class="stat"><b>6 páginas</b><span>gasto, dotación, remuneraciones, Código del Trabajo y regiones</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="informe">
+      <div class="wrap">
+        <h2>El informe</h2>
+        <p class="section__intro">Navega las páginas y usa los filtros de año, mes, región e institución.</p>
+        <div class="report">
+          <iframe title="Métrica Pública · informe" src="https://app.powerbi.com/view?r=eyJrIjoiM2I3MDI4OTEtM2ExYS00YzY5LWI0Y2UtZTMzMmVmOGEyMzYyIiwidCI6ImU4ZDkwZTgwLTgzOTktNGNjMy1hZDM1LWJmNmVjZTg2ZTZjOCJ9" allowfullscreen="true" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="fuente">
+      <div class="wrap">
+        <h2>De dónde salen los datos</h2>
+        <ul class="list">
+          <li>Información publicada por los propios organismos en el Portal de Transparencia, conforme a la Ley N.º 20.285 sobre Acceso a la Información Pública.</li>
+          <li>Se cuentan cargos publicados, no personas: en el sector público una persona puede tener legítimamente más de un cargo.</li>
+          <li>Cada cifra refleja lo publicado a la fecha del corte. Cuando un organismo publica con atraso, el mes más reciente puede estar incompleto.</li>
+        </ul>
+        <p class="note">Corte vigente: 19 de noviembre de 2026.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="resultados">
+      <div class="wrap">
+        <h2>Resultados</h2>
+        <p class="section__intro">El análisis detectó meses sin publicar y períodos mal rotulados. Se presentaron al Consejo para la Transparencia.</p>
+        <ul class="stats">
+          <li class="stat"><b>23</b><span>reclamos abiertos por el Consejo, uno por organismo</span></li>
+          <li class="stat"><b>2</b><span>organismos que ya corrigieron su publicación</span></li>
+          <li class="stat"><b>1</b><span>reclamo acogido por el Consejo Directivo</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="autoria">
+      <div class="wrap">
+        <h2>Autoría</h2>
+        <p class="section__intro">Dirección, reglas de negocio y validación: Isabel Figueroa V. Procesamiento de datos y programación realizados con asistencia de inteligencia artificial (Claude, de Anthropic), bajo revisión de la autora.</p>
+        <div class="cta">
+          <a class="btn btn--ghost" href="https://isabelfigueroav.github.io/conectadata/">Conectadata ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Métrica Pública · Chile. Elaborado con información pública.</p>
+    </div>
+  </footer>
+</body>
+</html>
